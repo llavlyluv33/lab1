@@ -18,6 +18,7 @@ def logger(func):
 
 
 # Задание 2
+
 def retry(attempts, delay, exceptions=None):
     if attempts < 1:
         raise ValueError("attempts must be >= 1")
